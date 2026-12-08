@@ -1,0 +1,4 @@
+convenient 方便的
+
+
+Kelly is worried about the psychological effects of AI and robots on people, that make sense to some extent,Nowadays, AI is developing rapidly, and many tasks, espicially in the software industry, may be automated, This may cause some workers to worry about their job security, However, I agree with Paul that automation is a positive develpoment overall. This is because automation can bring significant benefits to the workplace. For example, as a software engineering student, I find that AI makes software development much more convenient, I major in software engineering. Instead of writing every line of code ourselves, we can focus on designing the software framwork and let AI handle routine coding tasks. This can speed up the development process, thereby reducing labor costs. That make sense to some extent, For these reasons, I believe automation is a positive development oveall.
